@@ -1,0 +1,9 @@
+[submodule "skills/how"]
+	path = skills/how
+	url = https://github.com/poteto/how
+[submodule "skills/brainmaxxing"]
+	path = skills/brainmaxxing
+	url = https://github.com/poteto/brainmaxxing
+[submodule "skills/noodle"]
+	path = skills/noodle
+	url = https://github.com/poteto/noodle
