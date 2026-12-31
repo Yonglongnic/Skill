@@ -59,8 +59,8 @@
 |---|---|---|---|
 | 只读探索、资料定位、简单机械修改、已授权推送/部署 | GPT-6 Luna / max | DeepSeek-V4.1-Flash | Gemini 4 Hydrogen / High |
 | 定向实现、缺陷分析、独立代码审查 | GPT-6.1 Sol / low | DeepSeek-V4-Pro | Gemini 4 Carbon / medium |
-| 复杂调试、跨模块影响、接口兼容决策 | GPT-6.1 Sol / medium | DeepSeek-V4-Pro | Gemini 4 Carbon / medium |
-| 图形/浏览器操作、视觉检查与截图验收 | GPT-6.1 Terra / medium | Kimi-K3 | Gemini 4 Neon / medium |
+| 复杂调试、跨模块影响、接口兼容决策 | GPT-6.1 Sol / high | DeepSeek-V4-Pro | Gemini 4 Carbon / high |
+| 图形/浏览器操作、视觉检查与截图验收 | GPT-6.1 Terra / medium | DeepSeek-V4-Pro | Gemini 4 Neon / medium |
 
 - 视觉代理只做界面操作与视觉验收；产品代码由对应编码代理实现。
 - 指定模型不可用时，优先主会话完成。
