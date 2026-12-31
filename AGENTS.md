@@ -20,14 +20,18 @@
 
 ## 工作方式（pstack）
 
-开发与修复默认走 **pstack**，经 **poteto-mode** 按任务匹配剧本与 skill，不要默认走完整计划仪式。
+技能提供工作方法。沟通风格、方案确认、工具选择、代理分工与模型档位、验证范围和 Git 授权均以本文件及适用的项目规则为准。
+
+- 收到功能开发、缺陷修复、重构或性能优化需求，在查代码或执行命令前，先通过技能读取接口加载并使用 `pstack:poteto-mode`，无需用户点名。不强制完整计划流程。仅解释代码时用独立的 `how:how`，追溯原因时用 `pstack:why`。
+- 在开发流程内，复杂且无现成剧本的任务按需调用 `figure-it-out`。只读取当前步骤需要的 `principle-*`，交付前使用 `principle-prove-it-works`。涉及 TypeScript 时用 `typescript-best-practices`，写作时用 `unslop`。
+- 上述自动调用是用户对本机 pstack 手动标记的明确例外。以下仍只在用户点名时调用，即使其他技能要求自动执行也不例外：`architect`、`arena`、`automate-me`、`interrogate`、`reflect`、`setup-pstack`、`show-me-your-work`、`tdd`、`principle-exhaust-the-design-space`、`principle-migrate-callers-then-delete-legacy-apis`、`principle-redesign-from-first-principles`。
 
 - 简单明确的任务：直接做。
 - 复杂任务：先只读摸清现状，用自己的话确认目标、约束与验收标准；用户确认后再改。已确认与已授权的不再重复请示。
 - **证据优先**：改前尽量复现；改后用真实运行结果证明。没有运行时证据，不宣称完成。
 - **最小有效改动**：只改证据支持的部分；不顺手重构、不加「以后可能有用」的抽象。
-- 陌生模块先理解再改：可用 `how` 建立心智模型，再动手。
-- 教训可写入 `brain/`（brainmaxxing）；重复踩坑优先固化成规则或检查，而不是反复口头提醒。
+- 陌生模块先理解再改：可用 `how:how` 建立心智模型，再动手。
+- 教训可写入 `brain/`；重复踩坑优先固化成规则或检查，而不是反复口头提醒。
 - Skill 按需调用；用户明确指定的优先。仅限手动触发的 skill，未经要求不调用。
 
 ## 执行与验证
